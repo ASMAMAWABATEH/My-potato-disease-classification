@@ -1,8 +1,3 @@
-
-
-
-
-
 #!/usr/bin/env python3
 from bioblend.galaxy import GalaxyInstance
 import os
